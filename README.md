@@ -1690,6 +1690,13 @@ git diff <commit-hash>^!
 git diff <commit-hash>^! -- path/to/file
 ```
 
+`how to omit specific files from git stage`
+```sh
+# :! operator inside quotes connected w/ the filename
+# e.g.
+git add -A -- . ':!myFile.ts'
+```
+
 `if you forked a repo from some boomer who uses SSH instead of HTTPS:`
 ```sh
 git remote -v # see your remote stuff (you probably have an upstream or need one)
