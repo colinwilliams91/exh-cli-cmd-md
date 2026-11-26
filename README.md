@@ -1250,6 +1250,14 @@ chezmoi cd
 
 _WSL_
 
+`reach into the WSL partition via path in file explorer`
+```sh
+# \\wsl.localhost\<distro>\home\<user>
+\\wsl.localhost\Ubuntu\home\colin
+
+# from inside partition, reach out on CLI via mnt/c/ or mnt/<drive>/
+```
+
 `basic WSL commands docs (including all DISTROs installs)`:
 https://learn.microsoft.com/en-us/windows/wsl/basic-commands
 
