@@ -1690,6 +1690,20 @@ tree -a .
 git ls-files
 ```
 
+`check a specific file in git history CLI`
+```sh
+# diff of your specific file only--latest commit where file actually changed
+git log -p -1 -- <path/to/file>
+
+# follows the file even if it was renamed or something dumb
+git log -p -1 --follow -- <path/to/file>
+
+# diffs the latest commit on the remote (specific file)
+git show HEAD -- <path/to/file>
+
+# pass the --word-diff flag to see word-based changes instead of the full lines (works for git log, git show, maybe more...)
+```
+
 `use git diff but with a specific commit instead of the staged index only)`
 ```sh
 git diff <commit-hash>^!
