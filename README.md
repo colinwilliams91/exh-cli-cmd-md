@@ -1684,6 +1684,13 @@ tree -a .
 ```
 
 # XVI. Git
+`WORKTREES: show which branches are on which WT`
+```sh
+git worktree list
+# or show some metadata like "prunable"
+git worktree list -v
+```
+
 `check staged files (in the git index) (meaning committed, working tree clean)`
 ```sh
 # these are the files with changes (diffed against local disk of files)
